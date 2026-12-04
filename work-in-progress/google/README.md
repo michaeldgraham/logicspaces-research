@@ -1,0 +1,1 @@
+Here I check how the current Google Search AI Mode model interprets work in progress papers. Gemini 4 Hydrogen became the default model for all users worldwide on November 12, 2026.
